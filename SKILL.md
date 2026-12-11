@@ -22,7 +22,7 @@ Follow these 6 phases in order without skipping any gate:
 
 ### 2. Propose a High-Value Incremental Target
 Pick **one** focused, verifiable contribution and confirm it briefly with the user before writing code:
-- **Path A (Single Statute / Boundary Deep Dive)**: Formalize a new statute/article group, audit a specific arithmetic/logic cliff or cross-article conflict, or review an existing finding with judicial interpretations. See [references/formalization-recipe.md](references/formalization-recipe.md).
+- **Path A (Single Statute / Boundary Deep Dive)**: Formalize a new statute/article group, audit a specific arithmetic/logic cliff or cross-article conflict, model criminal/electronic-data forensics rules, or review an existing finding with judicial interpretations. See [references/formalization-recipe.md](references/formalization-recipe.md) and [references/criminal-electronic-evidence.md](references/criminal-electronic-evidence.md).
 - **Path B (Phase 3 Batch Pipeline, M3.1–M3.5)**: Contribute to bulk corpus adapters (`lexifina/china-law`), sharded Lake builds, deterministic cross-reference/definition extractors, or fail-closed `Norm` IR batch tooling. See [references/roadmap-tracks.md](references/roadmap-tracks.md).
 
 ### 3. Enforce Non-Negotiable Red Lines
@@ -70,3 +70,4 @@ lake build
 - [references/formalization-recipe.md](references/formalization-recipe.md) — 5-step statute formalization recipe, exact arithmetic & multi-interpretation patterns, and `Norm` IR batch rules.
 - [references/verification-checklist.md](references/verification-checklist.md) — 8-stage `verify.py` pipeline, `AxiomAudit.lean` rules, Windows/WSL pitfalls, and PR gate.
 - [references/roadmap-tracks.md](references/roadmap-tracks.md) — Phase 3 (`M3.1–M3.5`) milestones and the 15 legal domain tracks for picking high-value contributions.
+- [references/criminal-electronic-evidence.md](references/criminal-electronic-evidence.md) — Verified PRC Criminal Law, Criminal Procedure Law, Electronic Data Forensics Rules (`法发〔2016〕22号`, `公通字〔2018〕41号`, `法释〔2021〕1号`, `法发〔2022〕23号`), related laws/technical standards (`GB/T` / `GA/T` / `SF/Z`), and Lean 4 modeling patterns.

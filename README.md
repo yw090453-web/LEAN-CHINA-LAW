@@ -20,7 +20,8 @@ LEAN-CHINA-LAW/
     ├── constitution.md                  # AGENTS.md 最高宪法与三类规范定性红线
     ├── formalization-recipe.md          # 新增法规 5 步 Recipe 与第三阶段流水线约束
     ├── verification-checklist.md        # 8 步 verify.py 全量核验与 PR 准入清单
-    └── roadmap-tracks.md                # 第三阶段 M3.1–M3.5 与 15 条法域深度精证赛道
+    ├── roadmap-tracks.md                # 第三阶段 M3.1–M3.5 与 15 条法域深度精证赛道
+    └── criminal-electronic-evidence.md  # 刑法、刑事诉讼法、电子数据取证规则及配套法规与标准参考
 ```
 
 ## 安装与使用
@@ -42,6 +43,7 @@ git clone https://github.com/yw090453-web/LEAN-CHINA-LAW.git ~/.gemini/config/sk
 - **零幻觉法条核验**：强制对照权威官方语料与 SHA-256 指纹，严格区分 `legislativeDefect`、`interpretiveGap` 与 `constructiveLeave`。
 - **纯 Lean 4 内核约束**：强制零 Mathlib、零 `sorry` / `admit` / `native_decide` / 自定义 `axiom`，全量定理通过 `#print axioms` 审计。
 - **全量自动化门禁**：内置 `build_skeleton.py --check`、`build_site.py --check`、`sync_contributors.py --check` 与 `verify.py` 8 步核验检查表。
+- **刑事与电子数据取证专题库**：内置经核验的《刑法》《刑事诉讼法》《关于办理刑事案件收集提取和审查判断电子数据若干问题的规定》（法发〔2016〕22号）、《公安机关办理刑事案件电子数据取证规则》（公通字〔2018〕41号）、《刑诉法解释》（法释〔2021〕1号第 110–114 条）、《信息网络犯罪刑事诉讼程序意见》（法发〔2022〕23号）及 `GB/T 29360–29362-2023`、`GA/T 756-2021` 等技术标准与 Lean 4 建模指引。
 - **安全版本控制**：禁止 `git add -A` / `git add .`，保护历史归档与自动生成文件，严格按 PR 模板交付。
 
 ## 致谢与协议
